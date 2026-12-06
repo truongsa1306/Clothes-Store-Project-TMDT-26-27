@@ -1,4 +1,4 @@
-# Clothes Store Project TMDT 26-27
+# Clothes-Store-Project-TMDT-26-27
 
 A responsive fashion storefront demo built with React and Vite. The interface is inspired by the supplied OFFONOFFCLUB screenshots and shopping-flow analysis. Product details, inventory, delivery fees, payment, and order confirmation are mock data and are not connected to a live store.
 
